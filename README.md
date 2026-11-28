@@ -14,7 +14,7 @@ Hand-written aspects are canon: an item with a `base_aspects` entry or a mob wit
 ## Requirements
 - Minecraft 1.21.1
 - NeoForge 21.1.x
-- Thaumaturge 1.1.0 or newer
+- Thaumaturge 1.1.x (1.1.0 or newer, below 1.2)
 
 Optional: Thaumic Additions and Madman's Dreams. Their extra aspects are used when installed and skipped when not.
 

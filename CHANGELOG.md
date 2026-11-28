@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.11.2
+- **Thaumaturge range capped at 1.1.x** (`[1.1.0,1.2)`, was `[1.1,)`). The item and entity mixins are required, and their targets are checked on Thaumaturge 1.1.0 and 1.1.1; a later minor version is now refused with a clear message at launch instead of risking a mixin crash.
+- **Received payloads are bounded.** A client refuses an item overlay or mob table claiming more entries than its own item or entity registry holds, before allocating anything. The wire format is unchanged.
+
 ## 1.11.1
 - Fixed: a guessed mob naming an aspect from a mod that is not installed (for example Madman's Dreams' somnium) could be served above its threat tier's ceilings, because the missing aspect was dropped and the rest rescaled upward after the clamp. The missing aspect is now dropped before enrichment and the clamp. No change in packs where every aspect exists.
 

@@ -12,7 +12,7 @@
 
 ## File upload
 
-* **File:** `aspect_interpreter-1.11.1-neoforge-1.21.1-1.11.1.jar` (from `build/libs/`)
+* **File:** `aspect_interpreter-1.11.2-neoforge-1.21.1-1.11.2.jar` (from `build/libs/`)
 * **Release type:** Beta. It has run in one large pack; Beta sets expectations while others test it.
 * **Game version:** 1.21.1
 * **Mod loader:** NeoForge
@@ -23,7 +23,7 @@
   * Thaumaturge: *Required Dependency*
   * Thaumic Additions Community Edition: *Optional Dependency*
   * Madman's Dreams: *Optional Dependency*
-* **Changelog:** paste the 1.11.1 section of `CHANGELOG.md` (its first line is the upgrade note below).
+* **Changelog:** paste the 1.11.2 section of `CHANGELOG.md` (its first line is the upgrade note below).
 
 ## Description 
 
@@ -55,7 +55,7 @@ Every value we serve is listed in `config/aspect\\\_interpreter/assignments.json
 
 **Compatibility**
 
-Requires Thaumaturge 1.1+ on NeoForge 1.21.1. Thaumic Additions and Madman's Dreams aspects are used when installed.
+Requires Thaumaturge 1.1.x (1.1.0 up to, not including, 1.2) on NeoForge 1.21.1. Thaumic Additions and Madman's Dreams aspects are used when installed.
 
 Not affiliated with or endorsed by the Thaumaturge project.
 

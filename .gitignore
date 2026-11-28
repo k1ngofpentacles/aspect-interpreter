@@ -17,3 +17,7 @@ libs/*.jar
 # OS
 .DS_Store
 Thumbs.db
+# Local agent files and Python caches (never published)
+.claude/
+__pycache__/
+*.pyc

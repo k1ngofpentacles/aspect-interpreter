@@ -29,11 +29,19 @@ record OverlayPayload(Map<ResourceLocation, AspectList> items) implements Custom
                 });
             },
             buf -> {
-                int n = buf.readVarInt();
+                // An overlay never holds more items than the registry has: refuse a larger count before allocating.
+                int n = boundedCount(buf.readVarInt(), BuiltInRegistries.ITEM.size(), "items");
                 Map<ResourceLocation, AspectList> m = new LinkedHashMap<>();
                 for (int i = 0; i < n; i++) m.put(buf.readResourceLocation(), AspectList.STREAM_CODEC.decode(buf));
                 return new OverlayPayload(m);
             });
+
+    /** A received entry count, checked against what the client's registry could ever hold. */
+    static int boundedCount(int n, int max, String what) {
+        if (!PayloadBounds.within(n, max))
+            throw new io.netty.handler.codec.DecoderException("Aspect Interpreter: " + n + " " + what + " in a payload, at most " + max + " possible");
+        return n;
+    }
 
     /** The server's current overlay, sorted by item id. */
     static OverlayPayload current() {

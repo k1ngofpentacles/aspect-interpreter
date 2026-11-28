@@ -36,6 +36,7 @@ side = "BOTH"
 [[dependencies.aspect_interpreter]]
 modId = "thaumaturge"
 type = "required"
-versionRange = "[1.1,)"
+# Capped: the item and entity mixins are required, and their targets are verified on 1.1.0 and 1.1.1 only.
+versionRange = "[1.1.0,1.2)"
 ordering = "AFTER"
 side = "BOTH"
